@@ -6,6 +6,8 @@ Currently at **Nu.education**, building backend systems and AI-powered applicati
 
 My background is in enterprise software engineering with Java and Spring Boot, focusing on scalable architectures, security, reliability, and maintainability. I also develop AI-powered services using Python, with a focus on LLM integration, RAG, and agentic workflows.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaimis-angelos)
+
 ### Technical Expertise
 
 | Domain | Technologies |
@@ -20,4 +22,8 @@ My background is in enterprise software engineering with Java and Spring Boot, f
 
 Distributed systems · Software architecture · Applied AI · Concurrent programming
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaimis-angelos)
+### GitHub Contributions
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=AngelosZaimis&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</div>
